@@ -2,7 +2,6 @@
 
 > **Interactive tool for analyzing and visualizing code dependencies across JavaScript, TypeScript, and Java projects**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://www.javascript.com/)
 [![D3.js](https://img.shields.io/badge/D3.js-v7.8.5-orange.svg)](https://d3js.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
@@ -864,25 +863,12 @@ live-server --port=8080
 
 ---
 
-## 📄 License
-
-MIT License - see [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 Acknowledgments
 
 - **D3.js** - Powerful data visualization library
 - **Modern Browser APIs** - FileReader, Drag & Drop, Canvas
 - **Open Source Community** - Inspiration and best practices
 
----
-
-## 📞 Support & Contact
-
-- **GitHub Issues** - Bug reports and feature requests
-- **Documentation** - Comprehensive guides and examples
-- **Community** - Share your analysis results and insights
 
 ---
 
