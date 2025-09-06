@@ -1,0 +1,57 @@
+{
+  "name": "code-dependency-visualizer",
+  "version": "1.0.0",
+  "description": "Interactive tool for analyzing and visualizing code dependencies across JavaScript, TypeScript, and Java projects",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -o",
+    "dev": "live-server --port=8080 --open=/index.html",
+    "build": "npm run minify-js && npm run minify-css",
+    "minify-js": "uglifyjs app.js ast-parser.js dependency-analyzer.js graph-renderer.js -c -m -o dist/bundle.min.js",
+    "minify-css": "cleancss -o dist/styles.min.css styles.css",
+    "test": "echo \"No tests specified yet\" && exit 0",
+    "lint": "eslint *.js",
+    "format": "prettier --write *.js *.css *.html *.md",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "code-analysis",
+    "dependency-visualization",
+    "ast-parsing",
+    "d3js",
+    "javascript",
+    "typescript",
+    "java",
+    "software-architecture",
+    "graph-visualization",
+    "developer-tools"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/code-dependency-visualizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/code-dependency-visualizer/issues"
+  },
+  "homepage": "https://yourusername.github.io/code-dependency-visualizer",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.0",
+    "eslint": "^8.45.0",
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.0",
+    "prettier": "^3.0.0",
+    "uglify-js": "^3.17.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "Chrome >= 60",
+    "Firefox >= 55",
+    "Safari >= 12",
+    "Edge >= 79"
+  ]
+}
